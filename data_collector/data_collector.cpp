@@ -334,7 +334,7 @@ void write_sys_data_yaml(std::string log_file_path, struct DataCollectorPacket *
             stat_ptr = (char *)(msg_content + 1);
             datafile << ind << ind << ind << ind << "stat_ptr: [";
             for(int i = 0; i < msg_content->len; i++) {
-                datafile << stat_ptr[i] << ((i < msg_content->len-1) ? ", " : "");
+                datafile << +stat_ptr[i] << ((i < msg_content->len-1) ? ", " : "");
             }
             datafile << "]\n";
         }
